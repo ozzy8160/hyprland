@@ -1,0 +1,1 @@
+/home/ryan/.dotfiles/hypr/LT1/hyprland.lua
